@@ -1,10 +1,10 @@
 # Hotkey Combo Maker
 
-Sistema de combo-based hotkey remapping com modificadores acumulados para AutoHotkey 2.0.18+
+Cria atalhos extras com modificadores acumulados, para AutoHotkey 2.0.18+.
 
-## Quick Start
+## Como usar
 
-1. Execute `better-remap.ahk` (versão otimizada)
+1. Execute `hotkey-combo-maker.ahk`
 2. Duplo clique em **Shift** para ativar combo mode
 3. Pressione modificadores e depois uma tecla de comando
 4. Pronto! Recebeu um F13-F23 com seus modificadores
@@ -12,7 +12,7 @@ Sistema de combo-based hotkey remapping com modificadores acumulados para AutoHo
 
 ### Ativar combo
 
-Pressione **Shift duas vezes rapidamente** (dentro de 200ms por padrão)
+Pressione **Shift duas vezes rapidamente** (dentro de 250ms por padrão)
 ### Adicionar modificadores
 
 Enquanto combo está ativo, pressione:
@@ -69,7 +69,7 @@ Edite o topo do script com suas preferências:
 global COMBO_TIMEOUT := 1000         ; em milissegundos
 
 ; Janela para detectar duplo clique em Shift
-global DOUBLE_CLICK_DELAY := 200     ; em milissegundos
+global DOUBLE_CLICK_DELAY := 250     ; em milissegundos
 
 ; Teclas remapeáveis (mande para seus atalhos)
 ModKeys := ["D", "F", "O", "I", "N", "R", "W", "P", "T", "0", "BackSpace"]
@@ -77,5 +77,5 @@ ModKeys := ["D", "F", "O", "I", "N", "R", "W", "P", "T", "0", "BackSpace"]
 
 ## Arquivos
 
-- **`better-remap.ahk`** ← Use este. Versão compilada e otimizada para produção.
-- **`better-remap-documented.ahk`** ← Use se quiser estudar o código. Contém comentários linha-a-linha explicando cada função e lógica.
+- **`hotkey-combo-maker.ahk`** — versão de uso.
+- **`hotkey-combo-maker-documented.ahk`** — o mesmo script, comentado linha a linha e com beeps de feedback. Use para estudar o código.

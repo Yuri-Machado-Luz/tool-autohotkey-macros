@@ -31,6 +31,8 @@
 #Requires AutoHotkey v2.0.18+
 #SingleInstance Force
 
+CapsLock::Esc
+
 ; ============================================================================
 ; VARIÁVEIS DE ESTADO GLOBAL
 ; ============================================================================
@@ -57,7 +59,7 @@ global COMBO_TIMEOUT := 1000
 
 ; Janela de tempo (em ms) para detectar duplo clique em Shift
 ; Se dois Shift forem pressionados dentro desta janela, combo ativa
-global DOUBLE_CLICK_DELAY := 200
+global DOUBLE_CLICK_DELAY := 250
 
 
 ; ============================================================================
@@ -165,7 +167,7 @@ ExecuteRemap(keyIndex) {
 ;   → Feedback: SoundBeep 200Hz (combo fechado)
 ;
 ; DETECÇÃO DE DUPLO CLIQUE:
-;   → Usa DOUBLE_CLICK_DELAY (200ms) como janela máxima
+;   → Usa DOUBLE_CLICK_DELAY (250ms) como janela máxima
 ;   → timeSinceLastPress > DOUBLE_CLICK_DELAY → reseta contador
 ;   → Contador reseta automaticamente após 500ms de pausa
 ;

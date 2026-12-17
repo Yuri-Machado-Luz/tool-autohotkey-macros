@@ -1,49 +1,31 @@
-# Macros via Auto Hot Keys
+# Macros em AutoHotkey
 
-Esse repositório contém macros AHK variados para utilização geral.
+Scripts de AutoHotkey que uso no meu dia a dia no Windows. São feitos para o meu uso pessoal, então leia antes de rodar e ajuste ao seu teclado.
 
-> [!warning]
->
-> ## Scripts otimizados para uso pessoal
->
-> _Embora desenvolvidos sob o principio de modularidade — permitindo personalização em massa — recomendo discrição ao utilizá-los._
+Requer Windows 10 ou superior e [AutoHotkey 2.0.18+](https://www.autohotkey.com/download/). A [documentação oficial](https://www.autohotkey.com/docs/v2/) explica como os scripts funcionam.
 
-> [!note]
-> 
-> Remendo a leitura da [documentação oficial](https://www.autohotkey.com/docs/v2/) para melhor entendimento do funcionamento dos scripts.
-## Estrutura
-
-```tree
-active-development/  → Playground com scripts experimentais e em desenvolvimento
-plug-n-play/         → Scripts estáveis e prontos para usar
-tests/               → Testes de modularidade e conceitos
-```
 ## Scripts
 
-### 🎯 [plug-n-play/](./plug-n-play/)
+### [Hotkey Combo Maker](./scripts/hotkey-combo-maker/)
 
-Scripts prontos para produção. Copie o arquivo `.ahk` desejado e execute.
-### Requisitos
+Cria atalhos extras sem precisar de um teclado com teclas macro. Shift duas vezes abre o combo, Space/Ctrl/Alt acumulam modificadores e uma letra envia F13 a F23 com os modificadores escolhidos.
 
-- Windows 10+
-- [AutoHotkey 2.0.18+](https://www.autohotkey.com/download/)
-#### [**Hotkey Combo Maker**](./plug-n-play/shortcuts-combo-remap/README.md)
+- `hotkey-combo-maker.ahk` — versão de uso
+- `hotkey-combo-maker-documented.ahk` — o mesmo script, comentado linha a linha e com beeps de feedback
 
-Sistema baseado em combos para adição de atalhos com modificadores acumulados.
+[Como funciona e como personalizar](./scripts/hotkey-combo-maker/README.md)
 
-**Recursos:**
-- Duplo clique em Shift para ativar combo mode
-- Acumular modificadores (Space → Shift, Ctrl → Ctrl, Alt → Alt)
-- Enviar F13-F23 com modificadores via letras/números
-- Auto-close por timeout ou triplo Shift
+## Playground
 
-**Arquivos:**
-- `better-remap.ahk` — Versão otimizada (recomendada)
-- `better-remap-documented.ahk` — Versão com comentários detalhados
+[`playground/`](./playground/) guarda testes e ideias em andamento. Não é para uso direto: pode estar incompleto e muda sem aviso.
 
-[Documentação](./plug-n-play/shortcuts-combo-remap/README.md)
-### [active-development/](./active-development/)
+## Estrutura
 
-Arquivos experimentais e em desenvolvimento. **Não recomendado para uso.**
+```text
+scripts/     scripts prontos para usar, um por pasta
+playground/  experimentos e protótipos
+```
 
-- `playground.ahk` — Compilado de snippets variados para prototipar ideias
+## Licença
+
+[MIT](./LICENSE)

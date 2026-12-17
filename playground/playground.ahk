@@ -12,7 +12,7 @@
 ====================================WARNING!===================================
 */
 
-; === UMA VERSÃO ESTÁVEL JÁ EXISTE EM plug-n-play/better-remap*.ahk
+; === UMA VERSÃO ESTÁVEL JÁ EXISTE EM scripts/hotkey-combo-maker/
 ; === VERSÃO INICIAL DO SCRIPT DE REMAPPING - Versão estável funciona em modelo de "combos"
 
 ;@Ahk2Exe-IgnoreBegin
